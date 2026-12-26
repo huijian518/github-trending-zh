@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""抓取 GitHub Trending（Today）并按 stars today 降序生成中文速览。
+"""抓取 GitHub Trending（今日/本周/本月）并按 stars 周期增量降序生成中文速览。
 
-用法：python3 scripts/trending.py            # 生成当天日报并重建 INDEX
-      python3 scripts/trending.py --html f.html  # 用本地已保存的页面解析，不联网
+用法：
+  python3 scripts/trending.py                      # 今日榜（默认）
+  python3 scripts/trending.py --since weekly       # 本周榜
+  python3 scripts/trending.py --since monthly      # 本月榜
+  python3 scripts/trending.py --html f.html        # 用本地已保存页面解析，不联网
 只用标准库，无第三方依赖。
 """
 
@@ -15,31 +18,35 @@ import re
 import sys
 import urllib.request
 
-URL = "https://github.com/trending?since=daily"
+BASE = "https://github.com/trending?since={}"
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 )
+LABEL = {"daily": "今日", "weekly": "本周", "monthly": "本月"}
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DIGESTS = ROOT / "digests"
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
 
 
-def fetch(url: str = URL) -> str:
+def fetch(since: str) -> str:
     req = urllib.request.Request(
-        url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"}
+        BASE.format(since),
+        headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"},
     )
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", "replace")
 
 
-def pick_repo(block: str) -> str | None:
-    """仓库名只能从 <h2> 里取，且排掉 sponsors/ 链接。"""
+def pick_repo(block: str):
+    """仓库名只能从 <h2> 里取，且排掉 sponsors/ 之类链接。"""
     m = re.search(r"<h2[^>]*>(.*?)</h2>", block, re.S)
     if not m:
         return None
     for cand in re.findall(r'href="/([^"?#]+)"', m.group(1)):
-        if cand.count("/") == 1 and not cand.startswith(("sponsors/", "login", "signup")):
+        if cand.count("/") == 1 and not cand.startswith(
+            ("sponsors/", "login", "signup", "topics/")
+        ):
             return cand
     return None
 
@@ -50,8 +57,8 @@ def clean(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def parse(page: str) -> list[dict]:
-    rows: list[dict] = []
+def parse(page: str) -> list:
+    rows = []
     for block in re.split(r'<article class="Box-row">', page)[1:]:
         repo = pick_repo(block)
         if not repo:
@@ -68,7 +75,7 @@ def parse(page: str) -> list[dict]:
             total = int(m.group(1).replace(",", ""))
 
         today = None
-        m = re.search(r"([\d,]+)\s+stars\s+today", block)
+        m = re.search(r"([\d,]+)\s+stars\s+(?:today|this\s+week|this\s+month)", block)
         if m:
             today = int(m.group(1).replace(",", ""))
 
@@ -80,7 +87,7 @@ def parse(page: str) -> list[dict]:
         rows.append(
             {
                 "repo": repo,
-                "url": f"https://github.com/{repo}",
+                "url": "https://github.com/" + repo,
                 "lang": lang,
                 "total": total,
                 "today": today,
@@ -92,37 +99,58 @@ def parse(page: str) -> list[dict]:
     return rows
 
 
-def fmt(n: int | None) -> str:
-    return "—" if n is None else f"{n:,}"
+def fmt(n) -> str:
+    return "—" if n is None else "{:,}".format(n)
 
 
-def render(rows: list[dict], day: datetime.date) -> str:
+def slug(day: datetime.date, since: str) -> str:
+    if since == "daily":
+        return day.isoformat()
+    if since == "weekly":
+        iso = day.isocalendar()
+        return "{}-W{:02d}".format(iso[0], iso[1])
+    return "{}-{:02d}".format(day.year, day.month)
+
+
+def render(rows, day, since) -> str:
+    word = LABEL[since]
+    scope = {"daily": "Today", "weekly": "This week", "monthly": "This month"}[since]
     lines = [
-        f"# GitHub Trending 今日速览 · {day.isoformat()}",
+        "# GitHub Trending {}速览 · {}".format(word, slug(day, since)),
         "",
-        f"> 数据：github.com/trending（Date range = Today，Language = Any），按 stars today 降序；"
-        f"本页共 {len(rows)} 条。",
+        "> 数据：github.com/trending（Date range = {}，Language = Any），".format(scope)
+        + "按 stars {}降序；本页共 {} 条。".format(word, len(rows)),
         "",
-        "## 今日前三",
+        "## {}前三".format(word),
         "",
     ]
     for i, r in enumerate(rows[:3], 1):
         lines += [
-            f"**{i}. [{r['repo']}]({r['url']})**｜{r['lang']}｜+{fmt(r['today'])}｜总 star {fmt(r['total'])}",
+            "**{}. [{}]({})**｜{}｜+{}｜总 star {}".format(
+                i, r["repo"], r["url"], r["lang"], fmt(r["today"]), fmt(r["total"])
+            ),
             "",
-            f"{r['desc']}",
+            r["desc"],
             "",
         ]
 
     lines += [
         "## 全量榜单",
         "",
-        "| # | 仓库 | 语言 | 今日涨星 | 总 star | 简介 |",
+        "| # | 仓库 | 语言 | {}涨星 | 总 star | 简介 |".format(word),
         "|---|---|---|---|---|---|",
     ]
     for i, r in enumerate(rows, 1):
         lines.append(
-            f"| {i} | [{r['repo']}]({r['url']}) | {r['lang']} | +{fmt(r['today'])} | {fmt(r['total'])} | {r['desc'].replace('|', '·')} |"
+            "| {} | [{}]({}) | {} | +{} | {} | {} |".format(
+                i,
+                r["repo"],
+                r["url"],
+                r["lang"],
+                fmt(r["today"]),
+                fmt(r["total"]),
+                r["desc"].replace("|", "·"),
+            )
         )
 
     lines += [
@@ -139,19 +167,26 @@ def render(rows: list[dict], day: datetime.date) -> str:
 
 def update_index():
     files = sorted(DIGESTS.glob("20*.md"), reverse=True)
-    out = ["# 日报索引", "", "按日期倒序。", ""]
+    out = ["# 日报索引", "", "按日期倒序（日更 / 周更 / 月更混排）。", ""]
     for f in files:
-        out.append(f"- [{f.stem}](./{f.name})")
+        out.append("- [{}](./{})".format(f.stem, f.name))
     (DIGESTS / "INDEX.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 
 
-def update_readme_latest(rows: list[dict], day: datetime.date):
+def update_readme_latest(rows, day):
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
-    block = [f"### [{day.isoformat()}](./digests/{day.isoformat()}.md)", "", "| # | 仓库 | 语言 | 今日涨星 | 总 star |", "|---|---|---|---|---|"]
+    block = [
+        "### [{}](./digests/{}.md)".format(day.isoformat(), day.isoformat()),
+        "",
+        "| # | 仓库 | 语言 | 今日涨星 | 总 star |",
+        "|---|---|---|---|---|",
+    ]
     for i, r in enumerate(rows[:10], 1):
         block.append(
-            f"| {i} | [{r['repo']}]({r['url']}) | {r['lang']} | +{fmt(r['today'])} | {fmt(r['total'])} |"
+            "| {} | [{}]({}) | {} | +{} | {} |".format(
+                i, r["repo"], r["url"], r["lang"], fmt(r["today"]), fmt(r["total"])
+            )
         )
     new = "\n".join(block)
     text = re.sub(
@@ -165,6 +200,7 @@ def update_readme_latest(rows: list[dict], day: datetime.date):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--since", choices=["daily", "weekly", "monthly"], default="daily")
     ap.add_argument("--html", help="用本地保存的 trending 页面解析，不联网")
     args = ap.parse_args()
 
@@ -172,9 +208,9 @@ def main() -> int:
         page = pathlib.Path(args.html).read_text(encoding="utf-8", errors="replace")
     else:
         try:
-            page = fetch()
+            page = fetch(args.since)
         except Exception as e:  # noqa: BLE001
-            print(f"抓取失败：{e}", file=sys.stderr)
+            print("抓取失败：{}".format(e), file=sys.stderr)
             return 1
 
     rows = parse(page)
@@ -184,10 +220,17 @@ def main() -> int:
 
     day = datetime.datetime.now(TZ_CN).date()
     DIGESTS.mkdir(exist_ok=True)
-    (DIGESTS / f"{day.isoformat()}.md").write_text(render(rows, day), encoding="utf-8")
+    out = DIGESTS / (slug(day, args.since) + ".md")
+    out.write_text(render(rows, day, args.since), encoding="utf-8")
     update_index()
-    update_readme_latest(rows, day)
-    print(f"{day.isoformat()}：{len(rows)} 条，前三 {', '.join(r['repo'] for r in rows[:3])}")
+    if args.since == "daily":
+        update_readme_latest(rows, day)
+    print("{}（{}）：{} 条，前三 {}".format(
+        slug(day, args.since),
+        LABEL[args.since],
+        len(rows),
+        ", ".join(r["repo"] for r in rows[:3]),
+    ))
     return 0
 
 
