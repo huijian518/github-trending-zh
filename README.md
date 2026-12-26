@@ -1,26 +1,43 @@
 # GitHub Trending 中文速览（每日）
 
-每天一份，把 GitHub 官方 Trending 今日榜翻成中文：**按「今日涨星」降序排列**，语言不限，附场景化分类和处置建议。
+每天一份，把 GitHub 官方 Trending 今日榜翻成中文：**按「今日涨星」降序排列**，语言不限，附一句话中文说明和场景化筛选。
 
-不搬运别人的榜单，只做两件事：
+不搬运别人的榜单，也不做排行榜背书，只做三件事：
 
 1. **把数据说准** —— 仓库名、主要语言、今日新增星标、总 star，全部来自 trending 页面本身，页面上没有的不编。
-2. **把项目说清** —— 每个项目只说「是什么」和「适合什么场景」，不堆参数、不写长评。
+2. **把项目说清** —— 每个项目只说「是什么」和「适合什么场景」，不堆参数、不写长文。
+3. **把该不该装说透** —— 按七类日常场景（教学办公、校园 IT 运维、AI 应用、车机安卓、自驾户外、自建服务、游戏影音）每类最多挑一个，没合适就写「今日无」。口径见 [SCENES.md](./SCENES.md)。
 
 ## 最新一期
 
 <!-- LATEST:START -->
-_（首次运行后由 Actions 自动写入）_
+### [2026-12-26](./digests/2026-12-26.md)
+
+| # | 仓库 | 语言 | 今日涨星 | 总 star |
+|---|---|---|---|---|
+| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Dart | +2,375 | 77,668 |
+| 2 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,962 | 171,784 |
+| 3 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +1,504 | 11,558 |
+| 4 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | +1,281 | 112,272 |
+| 5 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +950 | 18,082 |
+| 6 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +870 | 10,207 |
+| 7 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +469 | 61,273 |
+| 8 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +354 | 26,020 |
+| 9 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Go | +340 | 2,490 |
+| 10 | [pydantic/monty](https://github.com/pydantic/monty) | Rust | +294 | 10,223 |
 <!-- LATEST:END -->
+
+全部历史日报见 [digests/INDEX.md](./digests/INDEX.md)。
 
 ## 目录结构
 
 ```
 .
-├── scripts/trending.py        # 抓取 + 解析 + 生成日报（纯标准库，无依赖）
-├── digests/                   # 每日日报，一天一个 md
+├── scripts/trending.py         # 抓取 + 解析 + 生成日报（纯标准库，无依赖）
+├── SCENES.md                   # 七类场景筛选与处置口径
+├── digests/                    # 每日日报，一天一个 md
 │   ├── 2026-12-26.md
-│   └── INDEX.md               # 全部日报索引（脚本自动重建）
+│   └── INDEX.md                # 全部日报索引（脚本自动重建）
 └── .github/workflows/daily.yml # 每天 08:30（北京时间）自动抓取并提交
 ```
 
@@ -38,7 +55,7 @@ _（首次运行后由 Actions 自动写入）_
 git clone https://github.com/huijian518/github-trending-zh.git
 cd github-trending-zh
 python3 scripts/trending.py          # 生成 digests/今天.md 并重建 INDEX
-git diff digests/                    # 看看有什么变化
+git diff digests/                    # 看看今天的榜有什么变化
 ```
 
 Windows 上同样是 `python scripts/trending.py`，不需要装任何第三方包。
@@ -46,8 +63,8 @@ Windows 上同样是 `python scripts/trending.py`，不需要装任何第三方�
 ## 免责声明
 
 - 所有项目信息以仓库页面为准，本仓库只做整理与翻译，不代表对项目的质量背书。
-- 「能不能装/该不该用」的判断只针对通用桌面环境给出思路，落到你自己的机器请自行核实 License、宿主依赖和硬件要求。
-- 榜单里可能出现成人内容、渗透测试、破解类项目，本仓库一律不推荐、不收录处置建议。
+- 「能不能装/该不该用」的判断只给处理思路，落到你自己的机器请自行核实 License、宿主依赖和硬件要求。
+- 榜单里可能出现成人内容、渗透测试、破解类项目，本仓库一律不推荐。
 
 ## License
 
