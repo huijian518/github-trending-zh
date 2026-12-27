@@ -17,20 +17,20 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-### [2026-12-26](./digests/2026-12-26.md)
+### [2026-12-27](./digests/2026-12-27.md)
 
 | # | 仓库 | 语言 | 今日涨星 | 总 star |
 |---|---|---|---|---|
-| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Dart | +2,375 | 77,668 |
-| 2 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,962 | 171,784 |
-| 3 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +1,504 | 11,558 |
-| 4 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | +1,281 | 112,272 |
-| 5 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +950 | 18,082 |
-| 6 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +870 | 10,207 |
-| 7 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +469 | 61,273 |
-| 8 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +354 | 26,020 |
-| 9 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Go | +340 | 2,490 |
-| 10 | [pydantic/monty](https://github.com/pydantic/monty) | Rust | +294 | 10,223 |
+| 1 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +1,380 | 13,231 |
+| 2 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,299 | 173,267 |
+| 3 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,276 | 19,929 |
+| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +938 | 26,975 |
+| 5 | [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | JavaScript | +930 | 6,441 |
+| 6 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Python | +906 | 6,613 |
+| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +740 | 10,894 |
+| 8 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +512 | 8,219 |
+| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +433 | 61,992 |
+| 10 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | TypeScript | +253 | 11,081 |
 <!-- LATEST:END -->
 
 全部日/周/月报见 [digests/INDEX.md](./digests/INDEX.md)。
