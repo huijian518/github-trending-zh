@@ -17,20 +17,20 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-### [2026-12-27](./digests/2026-12-27.md)
+### [2026-12-28](./digests/2026-12-28.md)
 
 | # | 仓库 | 语言 | 今日涨星 | 总 star |
 |---|---|---|---|---|
-| 1 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +1,380 | 13,231 |
-| 2 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,299 | 173,267 |
-| 3 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,276 | 19,929 |
-| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +938 | 26,975 |
-| 5 | [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | JavaScript | +930 | 6,441 |
-| 6 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Python | +906 | 6,613 |
-| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +740 | 10,894 |
-| 8 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +512 | 8,219 |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +433 | 61,992 |
-| 10 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | TypeScript | +253 | 11,081 |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +1,913 | 127,483 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,579 | 21,685 |
+| 3 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | +1,529 | 15,270 |
+| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +963 | 87,556 |
+| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +770 | 9,589 |
+| 6 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +675 | 8,318 |
+| 7 | [google/or-tools](https://github.com/google/or-tools) | C++ | +649 | 16,157 |
+| 8 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +504 | 11,478 |
+| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +230 | 8,233 |
+| 10 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | +227 | 1,415 |
 <!-- LATEST:END -->
 
 全部日/周/月报见 [digests/INDEX.md](./digests/INDEX.md)。
