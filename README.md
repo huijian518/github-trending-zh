@@ -17,20 +17,20 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-### [2026-12-28](./digests/2026-12-28.md)
+### [2026-12-29](./digests/2026-12-29.md)
 
 | # | 仓库 | 语言 | 今日涨星 | 总 star |
 |---|---|---|---|---|
-| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +1,913 | 127,483 |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,579 | 21,685 |
-| 3 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | +1,529 | 15,270 |
-| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +963 | 87,556 |
-| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +770 | 9,589 |
-| 6 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +675 | 8,318 |
-| 7 | [google/or-tools](https://github.com/google/or-tools) | C++ | +649 | 16,157 |
-| 8 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +504 | 11,478 |
-| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +230 | 8,233 |
-| 10 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | +227 | 1,415 |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +2,232 | 129,212 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,853 | 23,042 |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,546 | 28,834 |
+| 4 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,492 | 11,550 |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +1,071 | 88,679 |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | +920 | 2,864 |
+| 7 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +910 | 9,170 |
+| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +841 | 4,345 |
+| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +680 | 8,845 |
+| 10 | [google/or-tools](https://github.com/google/or-tools) | C++ | +605 | 16,727 |
 <!-- LATEST:END -->
 
 全部日/周/月报见 [digests/INDEX.md](./digests/INDEX.md)。
