@@ -17,20 +17,20 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-### [2026-12-29](./digests/2026-12-29.md)
+### [2026-12-30](./digests/2026-12-30.md)
 
 | # | 仓库 | 语言 | 今日涨星 | 总 star |
 |---|---|---|---|---|
-| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +2,232 | 129,212 |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,853 | 23,042 |
-| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,546 | 28,834 |
-| 4 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,492 | 11,550 |
-| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +1,071 | 88,679 |
-| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | +920 | 2,864 |
-| 7 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +910 | 9,170 |
-| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +841 | 4,345 |
-| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +680 | 8,845 |
-| 10 | [google/or-tools](https://github.com/google/or-tools) | C++ | +605 | 16,727 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,508 | 30,869 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +2,086 | 13,715 |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +1,877 | 5,483 |
+| 4 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +1,676 | 130,700 |
+| 5 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,197 | 24,132 |
+| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,134 | 361,301 |
+| 7 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | +692 | 18,087 |
+| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | +561 | 133,285 |
+| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +390 | 277,717 |
+| 10 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | +295 | 8,292 |
 <!-- LATEST:END -->
 
 全部日/周/月报见 [digests/INDEX.md](./digests/INDEX.md)。
