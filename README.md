@@ -17,20 +17,20 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-### [2026-12-30](./digests/2026-12-30.md)
+### [2026-12-31](./digests/2026-12-31.md)
 
 | # | 仓库 | 语言 | 今日涨星 | 总 star |
 |---|---|---|---|---|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,508 | 30,869 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +2,086 | 13,715 |
-| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +1,877 | 5,483 |
-| 4 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +1,676 | 130,700 |
-| 5 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,197 | 24,132 |
-| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,134 | 361,301 |
-| 7 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | +692 | 18,087 |
-| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | +561 | 133,285 |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +390 | 277,717 |
-| 10 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | +295 | 8,292 |
+| 1 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +2,574 | 33,273 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +2,326 | 15,159 |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,052 | 32,467 |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,689 | 362,775 |
+| 5 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,170 | 6,429 |
+| 6 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | — | +1,164 | 33,318 |
+| 7 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | +1,065 | 134,269 |
+| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | HTML | +1,024 | 5,814 |
+| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +776 | 278,392 |
+| 10 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Go | +635 | 97,362 |
 <!-- LATEST:END -->
 
 全部日/周/月报见 [digests/INDEX.md](./digests/INDEX.md)。
