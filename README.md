@@ -17,20 +17,20 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-### [2026-12-31](./digests/2026-12-31.md)
+### [2027-01-01](./digests/2027-01-01.md)
 
 | # | 仓库 | 语言 | 今日涨星 | 总 star |
 |---|---|---|---|---|
-| 1 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +2,574 | 33,273 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +2,326 | 15,159 |
-| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,052 | 32,467 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,689 | 362,775 |
-| 5 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,170 | 6,429 |
-| 6 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | — | +1,164 | 33,318 |
-| 7 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | +1,065 | 134,269 |
-| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | HTML | +1,024 | 5,814 |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +776 | 278,392 |
-| 10 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Go | +635 | 97,362 |
+| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,774 | 8,116 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,489 | 363,858 |
+| 3 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,260 | 16,203 |
+| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +1,189 | 227,604 |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +968 | 90,775 |
+| 6 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Python | +376 | 88,427 |
+| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | +318 | 9,871 |
+| 8 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | +213 | 28,141 |
+| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +207 | 56,114 |
+| 10 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | +152 | 43,140 |
 <!-- LATEST:END -->
 
 全部日/周/月报见 [digests/INDEX.md](./digests/INDEX.md)。
