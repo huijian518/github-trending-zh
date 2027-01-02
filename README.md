@@ -17,20 +17,20 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-### [2027-01-01](./digests/2027-01-01.md)
+### [2027-01-02](./digests/2027-01-02.md)
 
 | # | 仓库 | 语言 | 今日涨星 | 总 star |
 |---|---|---|---|---|
-| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,774 | 8,116 |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,489 | 363,858 |
-| 3 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,260 | 16,203 |
-| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +1,189 | 227,604 |
-| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +968 | 90,775 |
-| 6 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Python | +376 | 88,427 |
-| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | +318 | 9,871 |
-| 8 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | +213 | 28,141 |
-| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +207 | 56,114 |
-| 10 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | +152 | 43,140 |
+| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,564 | 10,013 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,051 | 365,215 |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +909 | 228,617 |
+| 4 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | +684 | 43,944 |
+| 5 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +444 | 56,570 |
+| 6 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | JavaScript | +397 | 56,937 |
+| 7 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | +362 | 28,444 |
+| 8 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Go | +309 | 9,226 |
+| 9 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +200 | 86,699 |
+| 10 | [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | Python | +195 | 14,888 |
 <!-- LATEST:END -->
 
 全部日/周/月报见 [digests/INDEX.md](./digests/INDEX.md)。
